@@ -12,4 +12,4 @@ $(EXEC): $(OBJECTS)
 %.o: %.cpp $(HEADERS)
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 clean:
-	rm source/*.o 
+	rm source/*.o Student
